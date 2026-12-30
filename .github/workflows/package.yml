@@ -8,6 +8,9 @@ name: package
 # aks-data-identity=1) and default account unixnu/password when secrets are unset.
 
 on:
+  push:
+    branches: [feat/dualboot-macos-part]
+    paths: ['.github/workflows/package.yml']
   workflow_dispatch:
     inputs:
       os:
@@ -24,7 +27,7 @@ on:
         description: "UEFI RAM memory-map target (all builds boot-8gb.img, boot-12gb.img and boot-16gb.img)"
         type: choice
         options: ["all", "8gb", "12gb", "16gb"]
-        default: "all"
+        default: "12gb"
       unixnu_ref:
         description: "UniXNU core ref (empty: pinned configs/companion-pins.toml commit on tags/main, or matching branch on feature branches)"
         type: string
@@ -40,7 +43,7 @@ on:
       data_size_gib:
         description: "Optional Data partition size in GiB (empty: board.toml default)"
         type: string
-        default: ""
+        default: "165"
       unique_chip_id:
         description: "Optional 8-hex-digit platform seed (empty: secret UNIXNU_UNIQUE_CHIP_ID, else default 00000001)"
         type: string
