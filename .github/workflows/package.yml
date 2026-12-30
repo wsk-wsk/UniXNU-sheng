@@ -10,7 +10,6 @@ name: package
 on:
   push:
     branches: [feat/dualboot-macos-part]
-    paths: ['.github/workflows/package.yml']
   workflow_dispatch:
     inputs:
       os:
