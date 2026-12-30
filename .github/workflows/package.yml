@@ -9,7 +9,8 @@ name: package
 
 on:
   push:
-    branches: [ci/activate-only]
+    branches: [feat/dualboot-macos-part]
+    paths: ['.github/workflows/package.yml']
   workflow_dispatch:
     inputs:
       os:
