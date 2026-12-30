@@ -1,0 +1,1 @@
+retrigger: activate package.yml on new fork (2026-12-30)
