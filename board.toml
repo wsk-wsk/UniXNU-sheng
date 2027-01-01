@@ -183,6 +183,10 @@ ramdisk_max_bytes = 199229440
 
 ["adt"."product"."u32"]
 "thin-bezel" = 1
+# The physical panel has no camera cutout in the status-bar area. Keep the Mac17,11 OS profile's
+# other display properties but tell WindowServer the panel is not partially occluded, so full-screen
+# apps do not reserve a black menu-bar placeholder row for a Dynamic Island.
+"partially-occluded-display" = 0
 
 
 
